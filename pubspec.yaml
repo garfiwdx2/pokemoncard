@@ -1,0 +1,15 @@
+
+name: pokemon_gacha_game_v4
+description: Pokemon Gacha Card Game V4
+publish_to: 'none'
+version: 4.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
